@@ -17,6 +17,8 @@ on:
       - "!tests/README.md"
       - "requirements-dev.txt"
 
+  workflow_dispatch:
+
 jobs:
   vars:
     runs-on: ubuntu-latest
